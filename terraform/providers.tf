@@ -18,14 +18,14 @@ provider "aws" {
   s3_use_path_style           = true
 
   endpoints {
-    eks            = "http://127.0.0.1:4566"
-    ecr            = "http://127.0.0.1:4566"
-    s3             = "http://127.0.0.1:4566"
-    rds            = "http://127.0.0.1:4566"
-    iam            = "http://127.0.0.1:4566"
-    secretsmanager = "http://127.0.0.1:4566"
-    ec2            = "http://127.0.0.1:4566"
-    sts            = "http://127.0.0.1:4566"
+    eks            = "http://floci:4566"
+    ecr            = "http://floci:4566"
+    s3             = "http://floci:4566"
+    rds            = "http://floci:4566"
+    iam            = "http://floci:4566"
+    secretsmanager = "http://floci:4566"
+    ec2            = "http://floci:4566"
+    sts            = "http://floci:4566"
   }
 }
 
