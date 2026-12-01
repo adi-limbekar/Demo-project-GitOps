@@ -158,4 +158,4 @@
       server:
         # Allows local HTTP access without forcing SSL errors on localhost
         extraArgs:
-        - --insecure
+        - '--insecure'
