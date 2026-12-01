@@ -75,7 +75,7 @@
       # 4. INSTALL PYTHON KUBERNETES DEPENDENCIES
       # ----------------------------------------------------
     - name: Install Python Kubernetes dependencies
-      ansible.builtin.pip:
+      ansible.builtin.apt:
         name:
           - python3-kubernetes
           - python3-yaml
